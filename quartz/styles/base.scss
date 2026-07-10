@@ -160,7 +160,6 @@ a {
 }
 
 .page {
-  max-width: calc(#{map.get($breakpoints, desktop)} + 300px);
   margin: 0 auto;
   & article {
     & > h1 {
@@ -215,6 +214,7 @@ a {
       padding: 0 1rem;
     }
     @media all and ($mobile) {
+      width:100%;
       margin: 0 auto;
     }
 
@@ -283,6 +283,7 @@ a {
 
     & .center > article {
       grid-area: grid-center;
+      width: 100%;
     }
 
     & footer {
@@ -291,8 +292,7 @@ a {
 
     & .center,
     & footer {
-      max-width: 100%;
-      min-width: 100%;
+      
       margin-left: auto;
       margin-right: auto;
       @media all and ($tablet) {
