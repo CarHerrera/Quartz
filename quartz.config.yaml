@@ -83,12 +83,14 @@ plugins:
   - source: github:quartz-community/github-flavored-markdown
     enabled: true
     order: 40
-  - source: github:quartz-community/table-of-contents
+  - source: github:CarHerrera/table-of-contents
     enabled: true
     order: 50
     layout:
       position: right
       priority: 30
+    options:
+      maxDepth: 4
   - source: github:quartz-community/crawl-links
     enabled: true
     options:
@@ -163,11 +165,6 @@ plugins:
     layout:
       position: left
       priority: 50
-  - source: github:quartz-community/graph
-    enabled: true
-    layout:
-      position: right
-      priority: 10
   - source: github:quartz-community/search
     enabled: true
     layout:
@@ -243,7 +240,7 @@ plugins:
       position: left
       priority: 25
       display: mobile-only
-  - source: github:quartz-community/bases-page
+  - source: github:CarHerrera/bases-page
     enabled: true
     options: {}
     order: 50
@@ -297,8 +294,6 @@ layout:
     folder:
       exclude:
         - reader-mode
-      positions:
-        right: []
     tag:
       exclude:
         - reader-mode
